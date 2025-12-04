@@ -1,0 +1,32 @@
+name: school_management_app
+description: School Management App Flutter
+publish_to: 'none'
+version: 1.0.1+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.1
+  http: ^1.6.0
+  provider: ^6.0.5
+  flutter_rating_bar: ^4.0.0
+  cached_network_image: ^3.2.3
+  cupertino_icons: ^1.0.2
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_messaging: ^16.0.4
+  fl_chart: ^0.66.0
+ 
+  # Icon library
+  font_awesome_flutter: ^10.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:                    
+  uses-material-design: true

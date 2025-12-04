@@ -1,0 +1,29 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "flutter-app-tutorial-f9252",
+          "appId": "1:415851049115:android:bcb9e036ead247fdf5563e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    },
+    "dart": {
+      "lib/firebase_options.dart": {
+        "projectId": "flutter-app-tutorial-f9252",
+        "configurations": {
+          "android": "1:415851049115:android:bcb9e036ead247fdf5563e",
+          "ios": "1:415851049115:ios:1f3c38ca9d1aed26f5563e",
+          "macos": "1:415851049115:ios:1f3c38ca9d1aed26f5563e",
+          "web": "1:415851049115:web:043eb235037be4d1f5563e",
+          "windows": "1:415851049115:web:556d5f32970509c9f5563e"
+        }
+      }
+    }
+  },
+  "functions": {
+    "source": "functions",
+    "codebase": "default"
+  }
+}

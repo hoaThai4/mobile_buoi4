@@ -1,0 +1,124 @@
+{
+  "project_info": {
+    "project_number": "415851049115",
+    "project_id": "flutter-app-tutorial-f9252",
+    "storage_bucket": "flutter-app-tutorial-f9252.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415851049115:android:1438d610b9560d48f5563e",
+        "android_client_info": {
+          "package_name": "com.example.firebase_flutter_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzZUGCgUchpbvTWriTlQNu5d2YWUUhOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415851049115:android:21cfae2359a4b768f5563e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzZUGCgUchpbvTWriTlQNu5d2YWUUhOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415851049115:android:f10c493afbbe1dddf5563e",
+        "android_client_info": {
+          "package_name": "com.example.personal_expense_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzZUGCgUchpbvTWriTlQNu5d2YWUUhOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415851049115:android:bcb9e036ead247fdf5563e",
+        "android_client_info": {
+          "package_name": "com.example.restaurant_review_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzZUGCgUchpbvTWriTlQNu5d2YWUUhOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415851049115:android:46db19a061754f7cf5563e",
+        "android_client_info": {
+          "package_name": "com.example.social_photo_share"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzZUGCgUchpbvTWriTlQNu5d2YWUUhOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415851049115:android:9cb40094c0ee1f47f5563e",
+        "android_client_info": {
+          "package_name": "com.example.social_photo_share_cloudinary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzZUGCgUchpbvTWriTlQNu5d2YWUUhOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
